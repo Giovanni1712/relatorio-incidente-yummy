@@ -27,9 +27,3 @@ Aprender a identificar protocolos de rede, documentar incidentes e propor soluç
 - TCP – protocolo que estabelece a conexão com os servidores.
 
 ---
-
-## Autor
-
-Nome: Giovanni  
-Nível: Iniciante em Segurança da Informação  
-Frase motivacional: Adapt. Learn. Persist. All for the dream.
