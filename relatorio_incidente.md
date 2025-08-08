@@ -36,13 +36,6 @@ Se a empresa tivesse 2FA, mesmo que o ex funcionario acertasse a senha ele nao i
 
 ---
 
-## 4. Feito por
-
-Analista de segurança: Giovanni  
-Nivel: Iniciante
-
----
-
 Aviso
 
 Esse relatório foi feito para aprendizado, não é real. Serve pra mostrar como funciona a analise de um problema de segurança em site.
