@@ -8,7 +8,7 @@ Este conteúdo é apenas educacional e não representa dados reais.
 
 ## Conteúdo
 
-- relatorio_iniciante.md: Relatório completo escrito por mim, com estilo de iniciante na área de segurança.
+- relatorio_incidente.md: Relatório completo escrito por mim.
 - Explicações simples sobre os protocolos envolvidos.
 - Recomendação de segurança para evitar futuros ataques.
 
